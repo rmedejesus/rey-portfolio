@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react'
 import { profile, core, skills, highlight, jobs, projects } from './data.js'
 import Hobbies from './Hobbies.jsx'
-//import profilePic from './public/profile-pic.jpg'
-//import reactLogo from './public/react-logo.png'
+//import profilePic from ''
+//import reactLogo from ''
 
 const routes = {
   '/about': () => ({ ...profile }),
@@ -67,7 +67,7 @@ export default function App() {
         <header>
           <div>
             <div class="card">
-              <img src={`${import.meta.env.BASE_URL}profile-pic.jpg`} alt="Profile Picture" />
+              <img src="./rey-portfolio/profile-pic.jpg" alt="Profile Picture" />
             </div>
             <h1>{profile.name}</h1>
             <p>{profile.role} with {profile.experience} of experience, building APIs with C# and .NET.</p>
@@ -124,7 +124,7 @@ export default function App() {
       </main>
 
       <footer>
-        <p class="footer-built">Built with <img src={`${import.meta.env.BASE_URL}react-logo.png`} alt="React" />, hosted on GitHub Pages.</p>
+        <p class="footer-built">Built with <img src="./rey-portfolio/react-logo.png" alt="React" />, hosted on GitHub Pages.</p>
         <p>&copy; {new Date().getFullYear()} {profile.name}. All rights reserved.</p>
       </footer>
     </>
