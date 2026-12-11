@@ -67,7 +67,7 @@ export default function App() {
         <header>
           <div>
             <div class="card">
-              <img src="./rey-portfolio//profile-pic.jpg" alt="Profile Picture" />
+              <img src="./profile-pic.jpg" alt="Profile Picture" />
             </div>
             <h1>{profile.name}</h1>
             <p>{profile.role} with {profile.experience} of experience, building APIs with C# and .NET.</p>
@@ -124,7 +124,7 @@ export default function App() {
       </main>
 
       <footer>
-        <p class="footer-built">Built with <img src="./rey-portfolio//react-logo.png" alt="React" />, hosted on GitHub Pages.</p>
+        <p class="footer-built">Built with <img src="./react-logo.png" alt="React" />, hosted on GitHub Pages.</p>
         <p>&copy; {new Date().getFullYear()} {profile.name}. All rights reserved.</p>
       </footer>
     </>
