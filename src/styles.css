@@ -292,4 +292,6 @@ footer p {
 .card img {
     border-radius: 14px;
     width: 240px;
+    height: 240px;
+    object-fit: cover;
 }
