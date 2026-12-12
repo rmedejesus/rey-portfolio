@@ -71,7 +71,7 @@ export default function Hobbies() {
   return (
     <>
       <div className="backdrop" aria-hidden="true">
-        <video ref={video} src="/snowboarding.mp4" muted loop playsInline preload="auto"
+        <video ref={video} src="" muted loop playsInline preload="auto"
           className={hasVideo ? 'ready' : ''} onLoadedData={() => setHasVideo(true)} onError={() => setHasVideo(false)} />
         <canvas ref={canvas} />
       </div>
