@@ -9,7 +9,7 @@ export const profile = {
 export const core = [
   { title: 'C# and .NET, Java, Golang', text: 'API services and web apps with C# .NET, MVC and WPF.',
     code: '[HttpGet("users/{id}")]\npublic async Task<IActionResult> Get(string id)\n    => Ok(await _users.FindAsync(id));' },
-  { title: 'REST APIs', text: 'CRUD services, Postman testing, and sign-on with IdentityServer4 (OAuth 2.0, OpenID Connect).',
+  { title: 'REST APIs', text: 'CRUD operations, caching, Postman testing, and SSO with IdentityServer4.',
     code: 'POST /api/users      201 Created\nGET  /api/users/42   200 OK\nPUT  /api/users/42   204 No Content' },
   { title: 'MongoDB and MS SQL', text: 'Database creation, normalisation and transactions.',
     code: 'db.users.find({ active: true })\n\nSELECT * FROM Users\nWHERE Active = 1;' },
