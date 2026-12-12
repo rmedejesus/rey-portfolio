@@ -1,8 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { profile, core, skills, highlight, jobs, projects } from './data.js'
 import Hobbies from './Hobbies.jsx'
-//import profilePic from ''
-//import reactLogo from ''
 
 const routes = {
   '/about': () => ({ ...profile }),
