@@ -26,22 +26,22 @@ export const skills = {
 export const highlight = ['C#', '.NET', 'ASP.NET MVC', 'REST APIs', 'MongoDB', 'Microsoft SQL Server']
 
 export const jobs = [
-  { company: 'SkiJapan.com', role: 'Software engineer / web developer', when: 'Jun 2024 – present', points: [
+  { company: 'SkiJapan.com', role: 'Software Engineer / Web Developer', when: 'Jun 2024 – present', points: [
     'Built the new SkiJapan.com site with PHP, consuming in-house backend APIs.',
     'Built and maintain the website for NBSJapan, a Niseko ski and snowboard school.',
     'Improve the reservation and booking system (PHP, MySQL, Angular).'] },
-  { company: 'SPLYZA', role: 'Backend software engineer', when: 'Jan 2021 – Nov 2023', points: [
+  { company: 'SPLYZA', role: 'Backend Software Engineer', when: 'Jan 2021 – Nov 2023', points: [
     'Built and maintained APIs for sports analytics apps with C#, .NET and GoLang.',
     'Worked with MongoDB, BigQuery and Firestore.',
     'Developed Apache Beam (Java) Dataflow jobs consuming Pub/Sub on Google Cloud.'] },
-  { company: 'Technopro Engineering, Osaka', role: 'Software engineer', when: 'Jan – Jul 2020', points: ['Learned Python with PyCharm.'] },
-  { company: 'Loanworks Technologies', role: 'Junior analyst programmer', when: 'Sep 2018 – Apr 2019', points: [
+  { company: 'Technopro Engineering, Osaka', role: 'Software Engineer', when: 'Jan – Jul 2020', points: ['Learned Python with PyCharm.'] },
+  { company: 'Loanworks Technologies', role: 'Junior Analyst Programmer', when: 'Sep 2018 – Apr 2019', points: [
     'Full-stack work on Macquarie Telecom order systems: C# MVC, MSSQL, REST.',
     'UI work with jQuery and Bootstrap; CI/CD with TFS.'] },
-  { company: 'Accenture', role: 'Associate software engineer', when: 'Jan – Aug 2018', points: [
+  { company: 'Accenture', role: 'Associate Software Engineer', when: 'Jan – Aug 2018', points: [
     'REST services and MuleSoft flows for AT&T Cisco Meraki orders.',
     'Built a billing system with Java Spring Data REST and MySQL.'] },
-  { company: 'PCCW Solutions', role: 'Solutions developer', when: 'Oct 2016 – Jan 2018', points: [
+  { company: 'PCCW Solutions', role: 'Solutions Developer', when: 'Oct 2016 – Jan 2018', points: [
     'Built an HR system from scratch with C# MVC and MS SQL.',
     'Tested a hospital WLAN access app with NUnit.'] },
   { company: 'Cognizant', role: 'IT helpdesk analyst (Working Student)', when: 'Jan – May 2015', points: ['Provided technical support for international clients.'] },
