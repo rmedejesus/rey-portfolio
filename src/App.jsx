@@ -67,7 +67,7 @@ export default function App() {
         <header>
           <div>
             <div class="card">
-              <img src="./profile-pic.jpg" alt="Profile Picture" />
+              <img src="./profile-pic.png" alt="Profile Picture" />
             </div>
             <h1>{profile.name}</h1>
             <p>{profile.role} with {profile.experience} of experience, building APIs with C# and .NET.</p>
